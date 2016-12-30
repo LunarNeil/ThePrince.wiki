@@ -27,6 +27,41 @@ As the game progresses, players will be able to expend resources or tug on allia
 
 Many functions, like alliances, will be supported by game mechanics but not specifically enumerated in the way they can be done or enforced. Players will be encouraged to communicate with each other, withdraw to have discussions, and to trade resources away from the table in clear violation of the City's law. Some laws are so hard to enforce that they're meaningless, but they will exist nonetheless.
 
+### Game Assets
+The game is mostly played with several decks of cards, but there will be a number of resource chits.
+
+* Gold Coins to track money
+* Plebeian Meeples to track popular support
+* Royal Seals to track favor
+
+Currency is important because lots of things will cost money. Popular support is one of the variables that is important for the interplay between the high and low classes, and one of the ways the high class gets reigned in by the needs of the city. Favor is an asset because it comes and goes so fluidly in the current climate, and it is one of the few ways you can compel the Princeling to take action. It's a kind of hitpoint as well. Think of it as your political capital.
+
+### Legitimacy
+Something which is important but not an asset is Legitimacy, which is more of a rough estimate of how reasonable a claim to the throne would sound. Legitimacy is also key to determining how well you can raise an army. Popular support sounds like it would be, but we all know that's not true.
+
+The game begins with a young and healthy Prince so there is no real reason that you need to accumulate legitimacy, except to be helpful at stopping riots. But if the unthinkable happens and the Prince falls down a flight of stairs (into a vat of acid) then a legitimate ruler will be needed to unite the state. Failing to do so will allow a foreign ruler to conquer the city and claim good cause for appointing themselves or a puppet as the new ruler.
+
+One caveat. Technically, succession is decided according to Royal Laws, but the traditions of legitimacy mean in a pragmatic sense it is more important to have a strong army and enough popular support that you will be able to calm the populace. Legitimate claims, without popular support, will fail to foreign invasion. It is easier to rule by the sword as a Caesar than by the quill as a legitimate but weak monarch.
+
+So issues of succession aside, your bonus Legitimacy can be tallied up like any other score. Titles are the most important way to build Legitimacy. You can earn or purchase Titles to strengthen your claim. Not all titles refer to a new rank (as in the Peerage ranks of England) but may also refer to reputations, military accomplishments, and high quality marriages. These secondary kinds of "titles" are usually less important than Peerage or bloodline succession for calculating your legitimacy, but a War of the Roses situation is entirely possible if you discount a lower family's ability to work their way up.
+
+### Winning by Legitimacy
+If the Princeling dies or the city-state descends into anarchy then a new legitimate ruler is needed. The Laws of the realm state that the (living) character with the greatest legitimacy is then chosen to lead the city-state as King. The process has two steps and usually takes a few turns.
+
+* First, the new Heir Presumptive must meet with the Regent and solemnly swear a holy oath to uphold the Laws of the realm. If they agree, the assume the Regency themselves at the end of that session. In the case that the Heir Presumptive and the Regent are the same person, this step can be skipped.
+
+* Second, the new Regent must issue an edict establishing an end to the old line and establishing a new Line of Succession, including a bunch of nonsense such as a royal name, the name of a royal house, and staffing a royal administration. Part of this process requires issuing the Act of Supremacy and giving other players until the end of this turn to sign it. This makes the Regent a King awaiting coronation.
+
+* Third, the new King must be receive a coronation, attended by his administration. This includes his Defender of the Faith and his Lord High Chancellor. Upon performing the ceremony, a crown is placed upon the head of the King and all assembled must hail the new King, the Defender, and the Chancellor. The game is now won.
+
+Several things can happen during this process. First, the heir presumptive may suffer a terrible and debilitating accident (murder) which renders them unable to take the throne. This is more likely when Laws have been removed that enforce obedience, or when the Heir Presumptive has no army. The process begins anew with the second most legitimate ruler who still claims to want the job.
+
+Second, the anarchy in the streets might be so dire that the revolting plebeians circumvent the process and establish a Republic right under your nose, which will force you into a very embarrassing conversation with the newly appointed Consul, who has won instead of you. Anarchy builds up slowly as a succession crisis unfolds, but a well prepared City Council can move quickly if helped by (or ruled by) a popularly supported and militarized non-noble character. This is the "Hail Caesar" failure condition for the nobility. 
+
+Third, and worst of all, the King's Third Cousin, having heard that the Prince has died, will have arrived to pay his respects but found the city devoid of order. In the name of peace and prosperity, he conquers the City and puts you all to the sword. This ending might be on a timer the second the Princeling dies. He might always choose to invade, but get repelled by any reasonably large army, so as to create a "you lose anyway" situation if you have totally wrecked the City.
+
+Lastly, the laws for appointing the King can be modified enough that the ending sequence is very different. The game will be designed to encourage the nobles to create a War of the Roses disaster for themselves.
+
 ### The Laws of the City
 The City has many obscure laws, but what really matters is who gets to enforce them. The city does not have an independent police force, nor do the common plebeians have the authority to lay hands on someone of royal blood. Even the authority to pass mortal judgement on anyone requires the authority of a noble title. The only reason anything will get done without a King in charge is because the laws can be broken down into a few different spheres:
 
