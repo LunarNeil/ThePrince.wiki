@@ -34,7 +34,7 @@ It's also important to remember that most of the "muscle" for enforcing any of t
 
 Given that the Royal Laws are not decided by a vote, but rather by fiat according to the highest sitting noble, or the Prince, you may decide that there's no point even bothering if someone higher than you wants to do the opposite of what you want. You are mostly correct. However, it takes a lot of money to go to the Royal Court, so never assume that your rivals will pony up the coin to make an appearance and supersede your authority.
 
-#### Council Laws
+#### - Council Laws
 Council Laws are enforced by popular vote within the City Council, a body of representatives made up by educated and well-respected plebeians. The council deals mostly with petty city administration and trade dealings, and does not hold much political power. For major rule offenses they must appeal to the Court of Nobles for a verdict and enforcement.
 
 The main power of the Council is the tremendous support they enjoy with the plebeians. The common folk do not have much power, but if you need to draw an army or levvy a tax or get anything done then you need people who think you're worth following. The Council, by its very nature, is a tremendous source of public legitimacy. It also arbitrates the "low" class affairs of businesses and guilds, and there's no way someone with just a bunch of dirty commoner coins would (or could!) ever dare challenge the nobility.
@@ -45,7 +45,7 @@ Nobles do not sit on the council because it is a demeaning office to sit as equa
 
 One of the things to remember about the Council and the Court is that laws are only are good as enforcement. If the balance of power ever shifts such that the Nobility cannot afford to enforce their superiority, then the legal weakness of the council ceases to actually mean anything. Structurally, the council is much more durable and capable of making powerful moves than the Noble Court. The plebeians just lack the means of enforcement at the beginning of the game, and the factions that sit on the council are pretty weak.
 
-#### Faction Duties
+#### - Faction Duties
 Faction Duties are rules enforced by a particular Faction. They can be seen a "laws that you own" because you get sole purview over how they are administered, and you are encouraged to do so with strategic personal concern. Some laws and traditions may state that "if you CAN perform your duty, then you MUST perform your duty" but those are only as good as the ability of someone else to stick it to you.
 
 Some of these duties are very similar to laws, such as the duty to arrest traitors to the crown or the duty to give judgement to the sinful. These can be thought of as "pocket laws" that you get to decide how you want to rule at any given time. These are immensely potent, and they give the individual factions a lot of their unique texture. Most law enforcement comes in the form of a faction duty.
