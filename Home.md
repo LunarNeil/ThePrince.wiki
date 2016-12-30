@@ -22,12 +22,36 @@ As the game progresses, players will be able to expend resources or tug on allia
 Many functions, like alliances, will be supported by game mechanics but not specifically enumerated in the way they can be done or enforced. Players will be encouraged to communicate with each other, withdraw to have discussions, and to trade resources away from the table in clear violation of the City's law. Some laws are so hard to enforce that they're meaningless, but they will exist nonetheless.
 
 ### The Laws of the City
-The City has many obscure laws, but what really matters is who gets to enforce them. We can break down the laws into a few categories:
+The City has many obscure laws, but what really matters is who gets to enforce them. The city does not have an independent police force, nor do the common plebeians have the authority to lay hands on someone of royal blood. Even the authority to pass mortal judgement on anyone requires the authority of a noble title. The only reason anything will get done without a King in charge is because the laws can be broken down into a few different spheres:
 
-#### Traditions
+#### - Traditions
 Traditions are the most weakly enforced of all rules, but they also cannot be repealed. This makes them really useful for immortalizing "health of the game" style rules of decorum to prevent total anarchy. Breaking with tradition does also carry a penalty of angering the plebians and lowering their support of you, which is bad for everyone except the plebian agitators.
 
-#### Royal Laws
+#### - Royal Laws
+Royal Laws are enforced by fiat of highest authority, ending with the Prince, within the Court of Nobles. These rules generally cover issues relating to class privilege and the administration of the Crown funds. Most of these are naval-gazing stupidity, such as the Sumptuary Laws that govern how luxurious a fabric you can wear, but the Royal Laws unlock the path to winning the game via appointment and legitimacy. Some factions depend almost entirely upon legitimacy and titles, and others just find it an extremely useful bit of leverage.
+
+It's also important to remember that most of the "muscle" for enforcing any of the laws will stem from individuals within the Court, even if it has nothing to do with the Royal Laws themselves. This is a valuable club to be in, even if most of the club rules are entirely stupid. Maintaining a high status has lots of secondary benefits.
+
+Given that the Royal Laws are not decided by a vote, but rather by fiat according to the highest sitting noble, or the Prince, you may decide that there's no point even bothering if someone higher than you wants to do the opposite of what you want. You are mostly correct. However, it takes a lot of money to go to the Royal Court, so never assume that your rivals will pony up the coin to make an appearance and supersede your authority.
 
 #### Council Laws
-#### Faction Laws
+Council Laws are enforced by popular vote within the City Council, a body of representatives made up by educated and well-respected plebeians. The council deals mostly with petty city administration and trade dealings, and does not hold much political power. For major rule offenses they must appeal to the Court of Nobles for a verdict and enforcement.
+
+The main power of the Council is the tremendous support they enjoy with the plebeians. The common folk do not have much power, but if you need to draw an army or levvy a tax or get anything done then you need people who think you're worth following. The Council, by its very nature, is a tremendous source of public legitimacy. It also arbitrates the "low" class affairs of businesses and guilds, and there's no way someone with just a bunch of dirty commoner coins would (or could!) ever dare challenge the nobility.
+
+One note: the Council has a charter provision which allows them to poach other laws and administer them as Council business. It does his by "buying" the law for a chunk of plebeian support. This is something that only is possible if the city is near chaos, but it is one of the ways that the Council can gain more power. The downside is the Council can also get bogged down under a tremendous amount of additional legislative agenda, so a different faction choosing to divest itself of a responsibility might get the better end of the deal.
+
+Nobles do not sit on the council because it is a demeaning office to sit as equal with commoners. They also do not speak before the council for similar reasons. If the nobility wish to influence council proceedings then they buy votes, threaten faction representatives, or send armed faction guards to shut it down.
+
+One of the things to remember about the Council and the Court is that laws are only are good as enforcement. If the balance of power ever shifts such that the Nobility cannot afford to enforce their superiority, then the legal weakness of the council ceases to actually mean anything. Structurally, the council is much more durable and capable of making powerful moves than the Noble Court. The plebeians just lack the means of enforcement at the beginning of the game, and the factions that sit on the council are pretty weak.
+
+#### Faction Duties
+Faction Duties are rules enforced by a particular Faction. They can be seen a "laws that you own" because you get sole purview over how they are administered, and you are encouraged to do so with strategic personal concern. Some laws and traditions may state that "if you CAN perform your duty, then you MUST perform your duty" but those are only as good as the ability of someone else to stick it to you.
+
+Some of these duties are very similar to laws, such as the duty to arrest traitors to the crown or the duty to give judgement to the sinful. These can be thought of as "pocket laws" that you get to decide how you want to rule at any given time. These are immensely potent, and they give the individual factions a lot of their unique texture. Most law enforcement comes in the form of a faction duty.
+
+Note, most of the duties and thus the powers of a player are attached not to the player directly, but to titles that player holds. These titles may be a proper royal title, or they may be status as head of a household, or even the ownership of a piece of property. In one case they will be attached to the physical chair that the player sits in. These are assets which can be traded to other players, stolen, or eliminated entirely!
+
+Furthermore, even if your faction's power is immutable by man or king, it may be that your status as leader of that faction is entirely up for debate. One way to "lose" is to be reduced to the influence of a bystander.
+
+Faction Duties are the most susceptible to poaching by the council, especially if they are being shirked. The biggest target for the council is the duty of legal enforcement held by the Nobles. Being able to establish a state police force makes things much easier for the Council.
