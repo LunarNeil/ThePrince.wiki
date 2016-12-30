@@ -4,6 +4,8 @@ One of the major concepts in the game is **There are no Rules, only Laws of the 
 
 This means that the game is not running according to a rulebook, but that the "game" is gestalt experience created by the interplay of Law Cards currently on the table and in the hands of the other players. These laws can be removed from play (according to other laws) and that frees players from those constraints. The further they go, the more chaotic play becomes. The goal is to win the game according to the victory condition card (usually a Prince who must be seized by one player) or to lose the game according to the ruin condition card (usually a foreign ruler who conquers the city and claims the legitimacy of his relation to the royal family).
 
+Players want to remove annoying laws from play, or enforce laws against rivals, as well as shifting the balance of power in the direction that benefits them. Parliamentary procedure will be observed. Secret alliances and power plays will be made. Chaos will almost certainly reign.
+
 ### The Premise
 The King is dying and his only legitimate heir is too young to rule on his own. Or the King is dead and only a young prince remains. Or there was no King but something has changed, and now a power vacuum exists. Several major players have been preparing to step forward, and this is their time to strike. Will one consolidate power and take over the city-state? Or will the city descend into ruin as brazen power grabs destroy the legitimacy of the state?
 
