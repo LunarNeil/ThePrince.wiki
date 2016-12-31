@@ -11,4 +11,3 @@ The game is best with at least five different players, but you will only need th
 * C [[The Banker]] -- finance
 * C [[The Merchant]] -- trade
 * C [[The Philosopher]] -- council
-
