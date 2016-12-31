@@ -7,7 +7,9 @@ This means that the game is not running according to a rulebook, but that the "g
 Players want to remove annoying laws from play, or enforce laws against rivals, as well as shifting the balance of power in the direction that benefits them. Parliamentary procedure will be observed. Secret alliances and power plays will be made. Chaos will almost certainly reign.
 
 [[The Factions]]
+
 [[The Laws]]
+
 [[The Resources]]
 
 
