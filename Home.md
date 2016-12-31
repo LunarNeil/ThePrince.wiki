@@ -7,6 +7,9 @@ This means that the game is not running according to a rulebook, but that the "g
 Players want to remove annoying laws from play, or enforce laws against rivals, as well as shifting the balance of power in the direction that benefits them. Parliamentary procedure will be observed. Secret alliances and power plays will be made. Chaos will almost certainly reign.
 
 [[The Factions]]
+[[The Laws]]
+[[The Resources]]
+
 
 ### The Premise
 The King is dying and his only legitimate heir is too young to rule on his own. Or the King is dead and only a young prince remains. Or there was no King but something has changed, and now a power vacuum exists. Several major players have been preparing to step forward, and this is their time to strike. Will one consolidate power and take over the city-state? Or will the city descend into ruin as brazen power grabs destroy the legitimacy of the state?
