@@ -2,7 +2,7 @@ Your factions in The Prince determine what you can do and what your game will fe
 
 The game is best with at least five different players, but you will only need three to create enough of an unstable mix to have an enjoyable game. Game speed does not appreciably slog down with more players because the use of a clock is encouraged, and more players mean more of an automated city state. The more players the better.
 
-* R [[The Duke]] -- parliament 
+* R [[The Regent]] -- parliament 
 * R [[The Knight]] -- military
 * R [[The Princess]] -- foreign affairs
 * R [[The Bastard]] -- civic disasters
